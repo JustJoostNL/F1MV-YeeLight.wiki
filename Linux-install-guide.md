@@ -16,7 +16,7 @@ Execute this command in the directory to make it an executable:
 
 `chmod +x F1MV-YeeLight`
 
-Double click the file or execute `./F1MV-YeeLight to start the program`
+Double click the file or execute `./F1MV-YeeLight` to start the program
 
 And let the fun begin!
 
