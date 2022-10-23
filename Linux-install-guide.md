@@ -14,7 +14,7 @@ Go back to the F1MV-YeeLight-linux-x64 directory
 
 Execute this command in the directory to make it an executable:
 
-chmod +x F1MV-YeeLight
+`chmod +x F1MV-YeeLight`
 
 Double click the file or execute `./F1MV-YeeLight to start the program`
 
