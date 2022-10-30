@@ -1,8 +1,10 @@
 Download the latest release [here](https://github.com/koningcool/F1MV-YeeLight/releases) from the GitHub releases page.
 
-Extract the zip and put the folder somewhere on your system.
+Double click the exe file to install the program
 
-Open the folder, open the resources folder, open the app folder, and open config.js with a text editor
+Open the file explorer and open this file path `C:\Users\[username]\AppData\Local\Programs\F1MV-YeeLight\resources\app.asar.unpacked`
+
+Open config.js with a text editor
 
 - Change TrackStatusURL to the IP of the system where the Live-Timing is running (NO LOCALHOST, USE SYSTEM IP)
 
@@ -10,7 +12,7 @@ Open the folder, open the resources folder, open the app folder, and open config
 
 - Close and Save the file. 
 
-Go back to the F1MV-YeeLight-Win32-x64 directory and double click F1MV-YeeLight.exe
+Close the file explorer, click the icon on your desktop or search in start to open the program!
 
 Let the fun begin!
 
