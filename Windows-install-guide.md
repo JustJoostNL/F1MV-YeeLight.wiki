@@ -12,7 +12,7 @@ Open config.js with a text editor
 
 - Close and Save the file. 
 
-Close the file explorer, click the icon on your desktop or search in start to open the program!
+Close the file explorer, click the icon on your desktop or search in the windows start menu to open F1MV-YeeLight!
 
 Let the fun begin!
 
